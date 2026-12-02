@@ -67,3 +67,28 @@ Version de SUMO utilisée par l'équipe : 1.28.0.
 - Variables collectées, fréquence et modèle de Machine Learning à tester.
 - Mesure du gain de temps obtenu.
 EOF
+
+## Travailler avec les branches
+
+Chaque membre travaille sur sa propre branche, une branche par tâche (courte, avec un objectif clair). On ne réutilise pas une ancienne branche : pour une nouvelle tâche, on repart de `main`.
+
+1. Récupérer la dernière version :
+
+        git checkout main
+        git pull
+
+2. Créer sa branche :
+
+        git checkout -b nom-de-la-tache
+
+3. Travailler, puis envoyer :
+
+        git add fichier-ou-dossier
+        git commit -m "Message qui décrit le contenu"
+        git push -u origin nom-de-la-tache
+
+4. Sur GitHub, ouvrir une Pull Request avec une courte description et une capture d'écran. Au moins une autre personne la relit avant la fusion dans `main`.
+
+Convention de nommage proposée (à valider en réunion) : un préfixe selon le groupe, par exemple `sumo-reseau-routier` ou `ml-collecte-traci`.
+
+Le dossier `sumo/` n'existe pas encore : le groupe 1 le créera dans sa première branche, avec au moins un fichier dedans (Git ne garde pas les dossiers vides).
