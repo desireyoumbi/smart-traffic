@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # Smart Traffic
 
 Projet universitaire : un système qui prédit la congestion routière et recommande le meilleur itinéraire. Il repose sur la simulation de trafic (SUMO), le Machine Learning (Python) et un algorithme de plus court chemin (Dijkstra).
