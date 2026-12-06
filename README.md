@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # Smart Traffic
 
 Projet universitaire : un système qui prédit la congestion routière et recommande le meilleur itinéraire. Il repose sur la simulation de trafic (SUMO), le Machine Learning (Python) et un algorithme de plus court chemin (Dijkstra).
@@ -92,3 +91,28 @@ Chaque membre travaille sur sa propre branche, une branche par tâche (courte, a
 Convention de nommage proposée (à valider en réunion) : un préfixe selon le groupe, par exemple `sumo-reseau-routier` ou `ml-collecte-traci`.
 
 Le dossier `sumo/` n'existe pas encore : le groupe 1 le créera dans sa première branche, avec au moins un fichier dedans (Git ne garde pas les dossiers vides).
+
+## Installation de l'interface (Laravel)
+
+Prérequis : PHP et Composer.
+
+1. Se placer dans le dossier :
+
+        cd web
+
+2. Installer les bibliothèques (recrée le dossier `vendor/`, qui n'est pas partagé) :
+
+        composer install
+
+3. Créer sa configuration locale (le fichier `.env` n'est pas partagé non plus) :
+
+        cp .env.example .env
+        php artisan key:generate
+
+4. Démarrer le serveur de test :
+
+        php artisan serve
+
+La page d'accueil de Laravel s'affiche à l'adresse indiquée dans le terminal (en général http://127.0.0.1:8000).
+
+Chaque membre a son propre fichier `.env`, qui ne doit jamais être envoyé sur GitHub : il contiendra plus tard des mots de passe.
